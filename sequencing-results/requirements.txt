@@ -1,0 +1,4 @@
+openpyxl==3.1.5
+biopython==1.88
+google-api-python-client>=2.202,<3
+google-auth-oauthlib>=1,<2
